@@ -349,11 +349,11 @@ Multi-source observability data from an OpenStack system, including metrics, log
 
 ## Benchmark Collections
 
-### [UCR Time Series Anomaly Archive](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/UCR_TimeSeriesAnomalyDatasets2021.zip)
+### [UCR Time Series Anomaly Archive](https://www.cs.ucr.edu/%7Eeamonn/time_series_data_2018/)
 
 A large archive of univariate time-series anomaly-detection datasets designed to address common benchmark flaws.
 
-- Access: direct ZIP download; alternative record: [Figshare](https://figshare.com/articles/dataset/UCR_Time_Series_Anomaly_Detection_datasets_2021_/26410744).
+- Access: direct [ZIP download](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/UCR_TimeSeriesAnomalyDatasets2021.zip)..
 - Publication: [Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress](https://arxiv.org/abs/2009.13807).
 
 ### [Time-Series Benchmarking Suite for Univariate Anomaly Detection](https://github.com/TheDatumOrg/TSB-UAD) (TSB-UAD)

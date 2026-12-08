@@ -299,7 +299,7 @@ Oil-well time-series instances containing rare undesirable events (nine event cl
 - Anomalies: mixed real operational, simulated, and hand-drawn undesirable events.
 - Publication: [3W Dataset 2.0.0: a realistic and public dataset with rare undesirable real events in oil wells](https://doi.org/10.1038/s41597-026-07225-z).
 
-#### [Batch Distillation Anomaly Detection Dataset](https://doi.org/10.5281/zenodo.17395543)
+#### [Batch Distillation Anomaly Detection Dataset](https://zenodo.org/records/17395543)
 
 1 Hz recordings from 119 physical laboratory experiments on a batch-distillation plant (18 sensors, 13 actuators) with paired fault-free and induced-anomaly runs, measurement uncertainty, and expert annotations.
 

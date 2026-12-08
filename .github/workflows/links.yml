@@ -29,7 +29,9 @@ jobs:
         with:
           args: >-
             --timeout 30
-            --max-retries 2
+            --host-concurrency 2
+            --max-retries 3
+            --retry-wait-time 5
             ${{ github.event_name != 'schedule' && '--accept-timeouts' || '' }}
             --verbose
             --no-progress

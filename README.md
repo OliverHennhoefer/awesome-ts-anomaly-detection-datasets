@@ -151,7 +151,7 @@ Real service and client telemetry time series from Microsoft cloud monitoring sc
 - Anomalies: real operational anomalies.
 - Domain: cloud telemetry, service rates, latencies, and crash rates.
 
-### [OPS-SAT Anomaly Detection Dataset](https://doi.org/10.5281/zenodo.12588359) (OPSSAT-AD)
+### [OPS-SAT Anomaly Detection Dataset](https://zenodo.org/records/12588359) (OPSSAT-AD)
 
 Expert-curated single-channel telemetry fragments (2,123 fragments across 9 channels) from ESA's OPS-SAT CubeSat, preserving data gaps and sampling-rate changes.
 

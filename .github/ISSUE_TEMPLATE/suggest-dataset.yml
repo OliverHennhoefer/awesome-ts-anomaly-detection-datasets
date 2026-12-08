@@ -1,0 +1,68 @@
+name: Suggest a Dataset or Benchmark
+description: Propose a new time-series anomaly detection dataset, benchmark collection, or data hub.
+title: "[Dataset] "
+labels: ["dataset"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Dataset / Benchmark Name
+      placeholder: e.g., ESA Anomaly Dataset and Benchmark (ESA-ADB)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      description: Prefer official dataset pages, archival records (Zenodo, Dataverse, PhysioNet, UCI), or maintained repositories over mirrors.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Target Section
+      options:
+        - Univariate Datasets
+        - Multivariate Datasets
+        - Benchmark Collections
+        - Related Datasets
+        - Data Hubs and Catalogs
+    validations:
+      required: true
+  - type: dropdown
+    id: anomaly_source
+    attributes:
+      label: Anomaly Source / Labels
+      options:
+        - Real operational anomalies (labeled)
+        - Deliberately induced testbed / plant faults (labeled)
+        - Synthetic / injected anomalies (labeled)
+        - Mixed (real + induced/synthetic)
+        - Unlabeled / forecast-based
+    validations:
+      required: true
+  - type: input
+    id: access
+    attributes:
+      label: Access Requirements
+      placeholder: e.g., Open Zenodo record (CC BY 4.0), Kaggle account required, request form required
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Concise Description
+      description: One or two factual sentences covering domain, modality, and relevance to time-series anomaly detection.
+    validations:
+      required: true
+  - type: input
+    id: publication
+    attributes:
+      label: Publication / Reference Link (optional)
+      placeholder: https://...
+  - type: textarea
+    id: caveat
+    attributes:
+      label: Benchmark Caveat (optional)
+      description: Any published benchmark-quality concerns, label limitations, or scope restrictions, with supporting source links.

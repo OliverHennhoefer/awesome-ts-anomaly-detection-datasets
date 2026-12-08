@@ -1,0 +1,29 @@
+name: Report Broken Link or Benchmark Caveat
+description: Report a dead/changed URL, factual correction, or a documented benchmark caveat for an existing entry.
+title: "[Update] "
+labels: ["maintenance"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Affected Entry
+      placeholder: e.g., Yahoo! S5
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Issue Type
+      options:
+        - Broken or outdated link
+        - Add or update benchmark caveat
+        - Factual or taxonomy correction
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and Supporting Sources
+      description: Include the replacement URL (if applicable) or link the publication / maintainer note supporting a caveat or correction.
+    validations:
+      required: true

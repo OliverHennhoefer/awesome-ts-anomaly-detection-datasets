@@ -3,3 +3,14 @@
 
 # ETH Research Collection blocks automated link checkers.
 ^https://doi\.org/10\.3929/ethz-b-000415151$
+
+# DOIs that resolve to ACM Digital Library (HTTP 403 to automated link checkers).
+^https://dl\.acm\.org/doi/10\.1145/2783258\.2788611$
+^https://doi\.org/10\.1145/(1150402\.1150428|3055366\.3055375)$
+^https://doi\.org/10\.14778/3538598\.3538602$
+
+# ASCE Library blocks automated link checkers.
+^https://doi\.org/10\.1061/\(ASCE\)WR\.1943-5452\.0000969$
+
+# Documentation site; returns 404 until GitHub Pages is enabled and the first deploy runs.
+^https://oliverhennhoefer\.github\.io/awesome-ts-anomaly-detection-datasets/?$

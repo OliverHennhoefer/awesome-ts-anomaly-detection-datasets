@@ -1,0 +1,251 @@
+/* TSAD Datasets: a quiet, academic look on top of the Zensical modern theme. */
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+
+:root {
+  --ds-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --ds-border: #e5e7eb;
+  --ds-muted: #6b7280;
+  --ds-chip: #f3f4f6;
+  --ds-real: #257de0;
+  --ds-induced: #f47230;
+  --ds-simulated: #d28e05;
+  --ds-synthetic: #00a888;
+  --ds-mixed: #6a4ce2;
+  --ds-caveat: #b45309;
+  --ds-caveat-bg: #fffbeb;
+}
+
+[data-md-color-scheme="slate"] {
+  --ds-border: #2f3542;
+  --ds-muted: #9ca3af;
+  --ds-chip: #1f2430;
+  --ds-caveat: #f59e0b;
+  --ds-caveat-bg: rgba(245, 158, 11, 0.08);
+}
+
+/* Typography ------------------------------------------------------------- */
+
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: var(--ds-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h1 {
+  font-size: 2.1em;
+  margin-bottom: 0.4em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-size: 1.45em;
+  margin-top: 2em;
+  padding-top: 0.6em;
+  border-top: 1px solid var(--ds-border);
+}
+
+.md-typeset h3 {
+  font-weight: 600;
+}
+
+.md-typeset .ds-lede {
+  font-size: 1.08em;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+  margin: 0.6em 0 1.2em;
+}
+
+/* Tag row ---------------------------------------------------------------- */
+
+.ds-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin: -0.2em 0 0.8em;
+}
+
+.ds-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.38em 0.7em;
+  border-radius: 999px;
+  border: 1px solid var(--ds-border);
+  background: var(--ds-chip);
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+}
+
+.ds-tag::before {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: var(--ds-muted);
+}
+
+.ds-tag--real::before { background: var(--ds-real); }
+.ds-tag--induced::before { background: var(--ds-induced); }
+.ds-tag--simulated::before { background: var(--ds-simulated); }
+.ds-tag--synthetic::before { background: var(--ds-synthetic); }
+.ds-tag--mixed::before { background: var(--ds-mixed); }
+.ds-tag--access-open::before { background: #10b981; }
+.ds-tag--access-gated::before,
+.ds-tag--access-login::before,
+.ds-tag--access-request::before { background: #f59e0b; }
+
+.ds-tag--caveat {
+  color: var(--ds-caveat);
+  background: var(--ds-caveat-bg);
+  border-color: color-mix(in srgb, var(--ds-caveat) 35%, transparent);
+}
+.ds-tag--caveat::before { background: var(--ds-caveat); }
+
+/* Fact table ------------------------------------------------------------- */
+
+.md-typeset .ds-facts table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.78rem;
+  border: 1px solid var(--ds-border);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.md-typeset .ds-facts table:not([class]) th {
+  font-family: var(--ds-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: transparent;
+  border-bottom: 1px solid var(--ds-border);
+}
+
+.md-typeset .ds-facts table:not([class]) td {
+  border-top: 1px solid var(--ds-border);
+  padding: 0.55em 1em;
+  vertical-align: top;
+}
+
+.md-typeset .ds-facts table:not([class]) td:first-child {
+  width: 11em;
+  color: var(--ds-muted);
+  white-space: nowrap;
+}
+
+.md-typeset .ds-facts table:not([class]) tr:hover {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Figures ---------------------------------------------------------------- */
+
+.md-content__inner {
+  counter-reset: figure;
+}
+
+.md-typeset figure {
+  margin: 1.6em 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+.md-typeset figure img {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  border-radius: 6px;
+  padding: 0.4em;
+  box-sizing: border-box;
+}
+
+.md-typeset figcaption {
+  max-width: none;
+  margin: 0.6em 0 0;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  text-align: left;
+  font-style: normal;
+  color: var(--ds-muted);
+}
+
+.md-typeset figcaption::before {
+  counter-increment: figure;
+  content: "Figure " counter(figure) ". ";
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Tables in general ------------------------------------------------------ */
+
+.md-typeset table:not([class]) {
+  font-size: 0.76rem;
+}
+
+.md-typeset table:not([class]) th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Admonitions: flatter, thinner ------------------------------------------ */
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-width: 0 0 0 3px;
+  border-radius: 0 6px 6px 0;
+  box-shadow: none;
+  font-size: 0.78rem;
+}
+
+/* Citation block --------------------------------------------------------- */
+
+.md-typeset .ds-cite pre > code {
+  font-size: 0.72rem;
+}
+
+/* Landing page ----------------------------------------------------------- */
+
+.md-typeset .ds-hero {
+  margin: 0.5em 0 2em;
+}
+
+.md-typeset .ds-hero h1 {
+  font-size: 2.6em;
+  margin-bottom: 0.2em;
+}
+
+.md-typeset .ds-hero p {
+  font-size: 1.1em;
+  color: var(--md-default-fg-color--light);
+  max-width: 40em;
+}
+
+.md-typeset .ds-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.5em 0;
+}
+
+.md-typeset .ds-stat {
+  border: 1px solid var(--ds-border);
+  border-radius: 6px;
+  padding: 0.9em 1em;
+}
+
+.md-typeset .ds-stat strong {
+  display: block;
+  font-family: var(--ds-serif);
+  font-size: 1.9em;
+  line-height: 1.1;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .ds-stat span {
+  font-size: 0.72rem;
+  color: var(--ds-muted);
+}

@@ -2,6 +2,8 @@
 
 A curated list of public and research-accessible datasets for time-series anomaly detection, event detection, fault detection, and closely related benchmarking tasks.
 
+**Documentation site:** [oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) has one page per dataset with its origin, labels, format, known issues, citation and a data preview where available.
+
 The focus is on datasets with temporal structure and a plausible anomaly-detection use case. Some datasets are directly labeled for anomalies, while others are used through benchmark preprocessing, rare-event labels, domain events, or fault classes.
 
 > [!IMPORTANT]
@@ -270,7 +272,7 @@ Sequential network-traffic feature streams from nine commercial IoT devices infe
 
 - Access: public UCI Machine Learning Repository dataset.
 - Anomalies: deliberately executed botnet attacks.
-- Publication: [N-BaIoT: Network-Based Detection of IoT Botnet Attacks Using Deep Autoencoders](https://ieeexplore.ieee.org/document/8399342).
+- Publication: [N-BaIoT: Network-Based Detection of IoT Botnet Attacks Using Deep Autoencoders](https://doi.org/10.1109/MPRV.2018.03367731).
 
 #### [Secure Water Treatment](https://itrust.sutd.edu.sg/itrust-labs-home/itrust-labs_swat/) (SWaT)
 
@@ -381,9 +383,9 @@ Current, voltage, and vibration measurements from an electromechanical drive sys
 
 Air-compressor sensor streams from the Porto metro system for online anomaly detection and failure prediction in railway maintenance.
 
-- Access: public UCI dataset; archival record: [Zenodo](https://zenodo.org/records/6854240).
+- Access: public UCI dataset.
 - Anomalies: real operational air-production unit failures.
-- Publication: [The MetroPT dataset for predictive maintenance](https://www.nature.com/articles/s41597-022-01877-3).
+- Publication: [Predictive maintenance based on anomaly detection using deep learning for air production unit in the railway industry](https://doi.org/10.1109/DSAA53316.2021.9564181). The related [MetroPT](https://www.nature.com/articles/s41597-022-01877-3) dataset (Scientific Data, 2022) is a separate, later collection.
 
 #### [Rotor and Stator Faults in Rotating Machines](https://search-data.ubfc.fr/FR-13002091000019-2023-03-06-03_AMPERE-Detection-and-diagnostics-of-rotor-and.html) (AMPERE)
 
@@ -630,7 +632,7 @@ Passenger-count time series containing well-known anomalous events such as holid
 - Access: Kaggle account may be required (also included in [NAB](#numenta-anomaly-benchmark-nab)).
 - Domain: urban mobility and event detection.
 
-### [PaySim](https://github.com/BBQtime/Synthetic-Financial-Datasets-For-Fraud-Detection)
+### [PaySim](https://github.com/EdgarLopezPhD/PaySim)
 
 Synthetic mobile-money transaction log simulator for fraud-detection experiments.
 

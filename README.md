@@ -2,6 +2,8 @@
 
 A curated list of public and research-accessible datasets for time-series anomaly detection, event detection, fault detection, and closely related benchmarking tasks.
 
+**Documentation site:** [oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets](https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/) has one page per dataset with its origin, labels, format, known issues, citation and a data preview where available.
+
 The focus is on datasets with temporal structure and a plausible anomaly-detection use case. Some datasets are directly labeled for anomalies, while others are used through benchmark preprocessing, rare-event labels, domain events, or fault classes.
 
 > [!IMPORTANT]

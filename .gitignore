@@ -1,1 +1,5 @@
 .idea/
+# Documentation
+site/
+.data/
+__pycache__/

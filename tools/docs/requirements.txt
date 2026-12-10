@@ -1,0 +1,7 @@
+zensical
+pyyaml
+matplotlib
+numpy
+pandas
+pyarrow
+timeeval-gutentag

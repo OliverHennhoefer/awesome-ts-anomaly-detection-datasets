@@ -8,13 +8,13 @@ provenance: Real
 access: Open
 caveat: false
 year: 2024
-size: "Mission 1: 84 months (7.4 M rows in the benchmark test split); Mission 2: 21 months (3.1 M rows); plus a third mission in ESA-AD"
+size: "Longest benchmark training splits: Mission 1 84 months (7.4 M rows), Mission 2 21 months (3.1 M rows), each followed by a test period; plus a third mission in ESA-AD"
 channels: "Mission 1: 87 and Mission 2: 104 channels in the benchmark (telemetry and telecommands)"
 sampling: "Irregular on board; resampled to a uniform grid in ESA-ADB"
 anomaly_types: "Operator-confirmed anomalies, distinguished from rare nominal events; annotated with affected channels"
 labels: "Event-level annotations (start, end, channels, category) curated with spacecraft operators"
 anomaly_rate: "0.3 % to 4.9 % of points in the training splits (see figure)"
-license: "See Zenodo record; code MIT"
+license: "Data: CC BY 3.0 IGO (Zenodo); code: MIT"
 released: "2024 (Zenodo, arXiv)"
 source: https://zenodo.org/records/12528696
 paper: https://arxiv.org/abs/2406.17826
@@ -34,13 +34,13 @@ code: https://github.com/kplabs-pl/ESA-ADB
 | --- | --- |
 | Domain | Spacecraft operations |
 | Modality | Multivariate |
-| Size | Mission 1: 84 months (7.4 M rows in the benchmark test split); Mission 2: 21 months (3.1 M rows); plus a third mission in ESA-AD |
+| Size | Longest benchmark training splits: Mission 1 84 months (7.4 M rows), Mission 2 21 months (3.1 M rows), each followed by a test period; plus a third mission in ESA-AD |
 | Channels | Mission 1: 87 and Mission 2: 104 channels in the benchmark (telemetry and telecommands) |
 | Sampling | Irregular on board; resampled to a uniform grid in ESA-ADB |
 | Anomaly types | Operator-confirmed anomalies, distinguished from rare nominal events; annotated with affected channels |
 | Labels | Event-level annotations (start, end, channels, category) curated with spacecraft operators |
 | Anomaly rate | 0.3 % to 4.9 % of points in the training splits (see figure) |
-| License | See Zenodo record; code MIT |
+| License | Data: CC BY 3.0 IGO (Zenodo); code: MIT |
 | Released | 2024 (Zenodo, arXiv) |
 | Links | [Source](https://zenodo.org/records/12528696) · [Paper](https://arxiv.org/abs/2406.17826) · [Code](https://github.com/kplabs-pl/ESA-ADB) |
 

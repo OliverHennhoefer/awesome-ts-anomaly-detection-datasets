@@ -1,23 +1,23 @@
 ---
 title: MetroPT-3
 short: MetroPT-3
-summary: Six months of 1 Hz sensor data from the air production unit of a Porto metro train compressor, with analogue pressures, temperature and current, digital control signals, and failures documented in maintenance reports.
+summary: Six months of sensor data from the air production unit of a Porto metro train compressor, with analogue pressures, temperature and current, digital control signals, and failures documented in maintenance reports.
 domain: Railway predictive maintenance
 modality: Multivariate
 provenance: Real
 access: Open
 caveat: false
-year: 2022
+year: 2021
 size: "1,516,948 records, February to August 2020"
 channels: "15 signals: 7 analogue (TP2, TP3, H1, DV pressure, reservoirs, oil temperature, motor current) and 8 digital (COMP, DV electric, towers, MPG, LPS, pressure switch, oil level, caudal impulses)"
-sampling: "1 Hz"
+sampling: "0.1 Hz (one record every 10 s; the UCI page also states 1 Hz logging on board)"
 anomaly_types: "Air leaks in the compressor's air production unit (four reported events, all classed high stress)"
 labels: "Failure intervals from the company's maintenance reports (not a per-point label column)"
 anomaly_rate: "Four failure periods in six months"
 license: "CC BY 4.0"
-released: "2022 (Scientific Data; UCI; Zenodo)"
+released: "2021 (DSAA paper); UCI record 2023"
 source: https://archive.ics.uci.edu/dataset/791/metropt+3+dataset
-paper: https://www.nature.com/articles/s41597-022-01877-3
+paper: https://doi.org/10.1109/DSAA53316.2021.9564181
 ---
 
 # MetroPT-3
@@ -25,7 +25,7 @@ paper: https://www.nature.com/articles/s41597-022-01877-3
 <!-- BEGIN:facts -->
 <div class="ds-tags"><span class="ds-tag">Multivariate</span> <span class="ds-tag ds-tag--real">Real anomalies</span> <span class="ds-tag ds-tag--access-open">Open access</span></div>
 
-<p class="ds-lede">Six months of 1 Hz sensor data from the air production unit of a Porto metro train compressor, with analogue pressures, temperature and current, digital control signals, and failures documented in maintenance reports.</p>
+<p class="ds-lede">Six months of sensor data from the air production unit of a Porto metro train compressor, with analogue pressures, temperature and current, digital control signals, and failures documented in maintenance reports.</p>
 
 <div class="ds-facts" markdown>
 
@@ -35,19 +35,19 @@ paper: https://www.nature.com/articles/s41597-022-01877-3
 | Modality | Multivariate |
 | Size | 1,516,948 records, February to August 2020 |
 | Channels | 15 signals: 7 analogue (TP2, TP3, H1, DV pressure, reservoirs, oil temperature, motor current) and 8 digital (COMP, DV electric, towers, MPG, LPS, pressure switch, oil level, caudal impulses) |
-| Sampling | 1 Hz |
+| Sampling | 0.1 Hz (one record every 10 s; the UCI page also states 1 Hz logging on board) |
 | Anomaly types | Air leaks in the compressor's air production unit (four reported events, all classed high stress) |
 | Labels | Failure intervals from the company's maintenance reports (not a per-point label column) |
 | Anomaly rate | Four failure periods in six months |
 | License | CC BY 4.0 |
-| Released | 2022 (Scientific Data; UCI; Zenodo) |
-| Links | [Source](https://archive.ics.uci.edu/dataset/791/metropt+3+dataset) · [Paper](https://www.nature.com/articles/s41597-022-01877-3) |
+| Released | 2021 (DSAA paper); UCI record 2023 |
+| Links | [Source](https://archive.ics.uci.edu/dataset/791/metropt+3+dataset) · [Paper](https://doi.org/10.1109/DSAA53316.2021.9564181) |
 
 </div>
 <!-- END:facts -->
 
 !!! note "No data preview"
-    The data is hosted on UCI and Zenodo, which were not reachable when the figures for this site were generated.
+    The data is hosted on UCI, which was not reachable when the figures for this site were generated.
 
 ```mermaid
 flowchart LR
@@ -59,7 +59,7 @@ flowchart LR
 
 ## Origin and collection
 
-MetroPT was collected by Metro do Porto with researchers from INESC TEC and the University of Porto. Sensors were installed on the air production unit (APU) of a train's compressor, which supplies compressed air for braking and suspension. MetroPT-3 is the six-month subset published in *Scientific Data* and on UCI; a longer MetroPT-2 variant exists.
+MetroPT was collected by Metro do Porto with researchers from INESC TEC and the University of Porto. Sensors were installed on the air production unit (APU) of a train's compressor, which supplies compressed air for braking and suspension. MetroPT-3 (February to August 2020) is the subset published on UCI and introduced by Davari et al. (DSAA 2021). The MetroPT dataset described in *Scientific Data* (2022) and archived on [Zenodo](https://zenodo.org/records/6854240) is a different collection (January to June 2022, 1 Hz, with GPS signals and three failures).
 
 ## Anomalies and labels
 
@@ -80,7 +80,7 @@ gantt
 
 ## Format and access
 
-One CSV with a timestamp and the 15 signals. The UCI page and the Zenodo archive hold the same data.
+One CSV with a timestamp and the 15 signals, available from the UCI page.
 
 ## Known issues
 
@@ -90,13 +90,11 @@ One CSV with a timestamp and the 15 signals. The UCI page and the Zenodo archive
 ## Citation
 
 ```bibtex
-@article{veloso2022metropt,
-  title   = {The {MetroPT} dataset for predictive maintenance},
-  author  = {Veloso, Bruno and Ribeiro, Rita P. and Gama, Jo{\~a}o and Pereira, Pedro Mota},
-  journal = {Scientific Data},
-  volume  = {9},
-  pages   = {764},
-  year    = {2022},
-  doi     = {10.1038/s41597-022-01877-3}
+@inproceedings{davari2021metropt,
+  title     = {Predictive maintenance based on anomaly detection using deep learning for air production unit in the railway industry},
+  author    = {Davari, Narjes and Veloso, Bruno and Ribeiro, Rita P. and Pereira, Pedro Mota and Gama, Jo{\~a}o},
+  booktitle = {2021 IEEE 8th International Conference on Data Science and Advanced Analytics (DSAA)},
+  year      = {2021},
+  doi       = {10.1109/DSAA53316.2021.9564181}
 }
 ```

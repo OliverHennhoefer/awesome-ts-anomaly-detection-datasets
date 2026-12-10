@@ -8,13 +8,13 @@ provenance: Induced
 access: Open
 caveat: false
 year: 2023
-size: "Several experiments per fault and load level"
-channels: "Speed, phase currents and voltages, vibration"
-sampling: "See data record"
+size: "50 experiments (25 rotor/bearing, 25 stator), one 5-second acquisition each"
+channels: "11 columns: time, three phase voltages, three phase currents, speed, three accelerometers"
+sampling: "20 kHz"
 anomaly_types: "Ageing bearing, broken rotor bars, unbalanced supply (stator-side) faults"
 labels: "Per-experiment fault condition"
 anomaly_rate: "Per experiment"
-license: "See data record"
+license: "CC BY 3.0"
 released: "2023 (UBFC data repository)"
 source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06-03_AMPERE-Detection-and-diagnostics-of-rotor-and.html
 ---
@@ -32,13 +32,13 @@ source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06-03_AMPERE-Detec
 | --- | --- |
 | Domain | Rotating machinery (electric motors) |
 | Modality | Multivariate |
-| Size | Several experiments per fault and load level |
-| Channels | Speed, phase currents and voltages, vibration |
-| Sampling | See data record |
+| Size | 50 experiments (25 rotor/bearing, 25 stator), one 5-second acquisition each |
+| Channels | 11 columns: time, three phase voltages, three phase currents, speed, three accelerometers |
+| Sampling | 20 kHz |
 | Anomaly types | Ageing bearing, broken rotor bars, unbalanced supply (stator-side) faults |
 | Labels | Per-experiment fault condition |
 | Anomaly rate | Per experiment |
-| License | See data record |
+| License | CC BY 3.0 |
 | Released | 2023 (UBFC data repository) |
 | Links | [Source](https://search-data.ubfc.fr/FR-13002091000019-2023-03-06-03_AMPERE-Detection-and-diagnostics-of-rotor-and.html) |
 
@@ -46,7 +46,7 @@ source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06-03_AMPERE-Detec
 <!-- END:facts -->
 
 !!! note "No data preview"
-    The record is hosted on the Université Bourgogne Franche-Comté data portal, which blocks automated access. No preview figure has been generated, and some technical details (sampling rates, file layout) could not be verified for this page; consult the record.
+    The record is hosted on the Université Bourgogne Franche-Comté data portal, which blocks automated access. No preview figure has been generated; consult the record for file details.
 
 ```mermaid
 flowchart LR
@@ -76,7 +76,8 @@ Download from the UBFC record (DOI 10.25666/DATAUBFC-2023-03-06-03).
 ```bibtex
 @misc{ampere2023rotorstator,
   title     = {{AMPERE}: Detection and diagnostics of rotor and stator faults in rotating machines},
-  publisher = {Universit{\'e} Bourgogne Franche-Comt{\'e}},
+  author    = {Soualhi, Moncef and Soualhi, Abdenour and Nguyen, Thi-Phuong Khanh and Medjaher, Kamal and Clerc, Guy and Razik, Hubert},
+  publisher = {Laboratoire Amp{\`e}re},
   year      = {2023},
   doi       = {10.25666/DATAUBFC-2023-03-06-03}
 }

@@ -14,7 +14,7 @@ sampling: "1 second"
 anomaly_types: "Attacks on control loops: set-point, sensor and actuator manipulation, with concealment"
 labels: "Point-wise attack column (plus per-process attack columns up to 21.03)"
 anomaly_rate: "38 (20.07), 50 (21.03), 58 (22.04) and 52 (23.05) attacks"
-license: "See repository"
+license: "CC BY-SA 4.0 (repository)"
 released: "HAI 1.0 Feb 2020; 20.07, 21.03, 22.04, 23.05"
 source: https://github.com/icsdataset/hai
 paper: https://www.usenix.org/conference/cset20/presentation/shin
@@ -39,7 +39,7 @@ paper: https://www.usenix.org/conference/cset20/presentation/shin
 | Anomaly types | Attacks on control loops: set-point, sensor and actuator manipulation, with concealment |
 | Labels | Point-wise attack column (plus per-process attack columns up to 21.03) |
 | Anomaly rate | 38 (20.07), 50 (21.03), 58 (22.04) and 52 (23.05) attacks |
-| License | See repository |
+| License | CC BY-SA 4.0 (repository) |
 | Released | HAI 1.0 Feb 2020; 20.07, 21.03, 22.04, 23.05 |
 | Links | [Source](https://github.com/icsdataset/hai) · [Paper](https://www.usenix.org/conference/cset20/presentation/shin) |
 

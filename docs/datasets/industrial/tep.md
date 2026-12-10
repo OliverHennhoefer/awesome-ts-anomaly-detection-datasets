@@ -14,7 +14,7 @@ sampling: "3 minutes"
 anomaly_types: "20 process faults (IDV 1 to 20): step changes, random variation, slow drift, sticking valves and unknown faults"
 labels: "Fault number per run; fault onset after 1 h (training) or 8 h (testing)"
 anomaly_rate: "By construction; most of each faulty run is post-onset"
-license: "CC0 (Harvard Dataverse)"
+license: "Public-domain dedication (custom terms on Harvard Dataverse)"
 released: "Process 1993; Rieth et al. simulation set 2017"
 source: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1
 paper: https://doi.org/10.1016/0098-1354(93)80018-I
@@ -39,7 +39,7 @@ paper: https://doi.org/10.1016/0098-1354(93)80018-I
 | Anomaly types | 20 process faults (IDV 1 to 20): step changes, random variation, slow drift, sticking valves and unknown faults |
 | Labels | Fault number per run; fault onset after 1 h (training) or 8 h (testing) |
 | Anomaly rate | By construction; most of each faulty run is post-onset |
-| License | CC0 (Harvard Dataverse) |
+| License | Public-domain dedication (custom terms on Harvard Dataverse) |
 | Released | Process 1993; Rieth et al. simulation set 2017 |
 | Links | [Source](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1) · [Paper](https://doi.org/10.1016/0098-1354(93)80018-I) |
 

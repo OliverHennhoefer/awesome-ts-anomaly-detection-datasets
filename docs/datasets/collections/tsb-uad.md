@@ -1,7 +1,7 @@
 ---
 title: TSB-UAD
 short: TSB-UAD
-summary: An end-to-end univariate benchmark combining public series from 18 datasets with synthetic transformations of them and artificial series built from classification data, released with the VUS evaluation measures.
+summary: An end-to-end univariate benchmark combining public series from 18 datasets with synthetic transformations of them and artificial series built from classification data, evaluated with the VUS measures introduced in a companion paper.
 domain: Benchmark collection
 modality: Univariate
 provenance: Mixed
@@ -25,7 +25,7 @@ paper: https://www.vldb.org/pvldb/vol15/p1697-paparrizos.pdf
 <!-- BEGIN:facts -->
 <div class="ds-tags"><span class="ds-tag">Univariate</span> <span class="ds-tag ds-tag--mixed">Mixed anomalies</span> <span class="ds-tag ds-tag--access-open">Open access</span> <span class="ds-tag ds-tag--caveat">Benchmark caveat</span></div>
 
-<p class="ds-lede">An end-to-end univariate benchmark combining public series from 18 datasets with synthetic transformations of them and artificial series built from classification data, released with the VUS evaluation measures.</p>
+<p class="ds-lede">An end-to-end univariate benchmark combining public series from 18 datasets with synthetic transformations of them and artificial series built from classification data, evaluated with the VUS measures introduced in a companion paper.</p>
 
 <div class="ds-facts" markdown>
 
@@ -59,7 +59,7 @@ TSB-UAD was released by John Paparrizos, Yuhao Kang, Paul Boniol, Ruey Tsay, The
 - **Synthetic**: public series transformed to change difficulty (added noise, flattened or duplicated segments, changed lengths).
 - **Artificial**: series built by concatenating classes from UCR classification datasets, with the minority class labelled as anomalous.
 
-It was released together with **VUS** (Volume Under the Surface), a threshold-free extension of AUC that tolerates small label misalignments.
+Its evaluation uses **VUS** (Volume Under the Surface), introduced by the same group in a companion PVLDB paper, a threshold-free extension of AUC that tolerates small label misalignments.
 
 ## Anomalies and labels
 
@@ -84,6 +84,7 @@ The repository holds examples; the full data is downloaded from the link in the 
   volume  = {15},
   number  = {8},
   pages   = {1697--1711},
-  year    = {2022}
+  year    = {2022},
+  doi     = {10.14778/3529337.3529354}
 }
 ```

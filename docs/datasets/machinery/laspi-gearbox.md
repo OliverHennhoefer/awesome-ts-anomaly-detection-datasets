@@ -1,20 +1,20 @@
 ---
 title: Gearbox Faults (LASPI)
 short: Gearbox Faults (LASPI)
-summary: Current, voltage and vibration measurements from an electromechanical drive (three-phase asynchronous motor driving a gearbox) in seven experiments with different health states of bearings and gears, under varying operating conditions.
+summary: Current, voltage and vibration measurements from an electromechanical drive (three-phase asynchronous motor driving a gearbox) in 84 experiments covering seven health states of bearings and gears, under varying operating conditions.
 domain: Rotating machinery (gearbox)
 modality: Multivariate
 provenance: Induced
 access: Open
 caveat: false
 year: 2023
-size: "Seven experiments, each covering several operating conditions"
-channels: "Motor currents and voltages; vibration"
-sampling: "See data record"
+size: "84 experiments (7 health states x 3 speeds x 4 load levels), one 10-second acquisition each"
+channels: "7: three phase currents, one accelerometer near the intermediate shaft, three phase voltages"
+sampling: "25.6 kHz"
 anomaly_types: "Induced gearbox faults (bearings and gears) at different health states"
 labels: "Per-experiment health state"
 anomaly_rate: "Per experiment"
-license: "See data record"
+license: "CC BY 3.0"
 released: "2023 (UBFC data repository)"
 source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06_LASPI-Detection-and-diagnostics-of-gearbox.html
 ---
@@ -24,7 +24,7 @@ source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06_LASPI-Detection
 <!-- BEGIN:facts -->
 <div class="ds-tags"><span class="ds-tag">Multivariate</span> <span class="ds-tag ds-tag--induced">Induced anomalies</span> <span class="ds-tag ds-tag--access-open">Open access</span></div>
 
-<p class="ds-lede">Current, voltage and vibration measurements from an electromechanical drive (three-phase asynchronous motor driving a gearbox) in seven experiments with different health states of bearings and gears, under varying operating conditions.</p>
+<p class="ds-lede">Current, voltage and vibration measurements from an electromechanical drive (three-phase asynchronous motor driving a gearbox) in 84 experiments covering seven health states of bearings and gears, under varying operating conditions.</p>
 
 <div class="ds-facts" markdown>
 
@@ -32,13 +32,13 @@ source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06_LASPI-Detection
 | --- | --- |
 | Domain | Rotating machinery (gearbox) |
 | Modality | Multivariate |
-| Size | Seven experiments, each covering several operating conditions |
-| Channels | Motor currents and voltages; vibration |
-| Sampling | See data record |
+| Size | 84 experiments (7 health states x 3 speeds x 4 load levels), one 10-second acquisition each |
+| Channels | 7: three phase currents, one accelerometer near the intermediate shaft, three phase voltages |
+| Sampling | 25.6 kHz |
 | Anomaly types | Induced gearbox faults (bearings and gears) at different health states |
 | Labels | Per-experiment health state |
 | Anomaly rate | Per experiment |
-| License | See data record |
+| License | CC BY 3.0 |
 | Released | 2023 (UBFC data repository) |
 | Links | [Source](https://search-data.ubfc.fr/FR-13002091000019-2023-03-06_LASPI-Detection-and-diagnostics-of-gearbox.html) |
 
@@ -46,7 +46,7 @@ source: https://search-data.ubfc.fr/FR-13002091000019-2023-03-06_LASPI-Detection
 <!-- END:facts -->
 
 !!! note "No data preview"
-    The record is hosted on the Université Bourgogne Franche-Comté data portal, which blocks automated access. No preview figure has been generated, and some technical details (sampling rates, file layout) could not be verified for this page; consult the record.
+    The record is hosted on the Université Bourgogne Franche-Comté data portal, which blocks automated access. No preview figure has been generated; consult the record for file details.
 
 ```mermaid
 flowchart LR
@@ -57,7 +57,7 @@ flowchart LR
 
 ## Origin and collection
 
-The dataset was published in 2023 on the UBFC research data portal under the LASPI label (Laboratoire d'Analyse des Signaux et des Processus Industriels). An electromechanical driving system, a three-phase asynchronous motor driving a gearbox, was instrumented with electrical and vibration sensors. Seven experiments cover different health states of the gearbox components, each tested under several operating conditions.
+The dataset was published in 2023 on the UBFC research data portal under the LASPI label (Laboratoire d'Analyse des Signaux et des Processus Industriels). An electromechanical driving system, a three-phase asynchronous motor driving a gearbox, was instrumented with electrical and vibration sensors. 84 experiments cover seven health states of the gearbox components, each tested at three speeds (1500, 2100, 2700 rpm) and four load levels (0-75 %).
 
 ## Anomalies and labels
 
@@ -69,14 +69,15 @@ Download from the UBFC record. The record has a DOI (10.25666/DATAUBFC-2023-03-0
 
 ## Known issues
 
-- Seven experiments is a small number of distinct conditions; window-level random splits leak between train and test (as for [CWRU](cwru-bearing.md)).
+- Seven health states is a small number of distinct conditions; window-level random splits leak between train and test (as for [CWRU](cwru-bearing.md)).
 
 ## Citation
 
 ```bibtex
 @misc{laspi2023gearbox,
   title     = {{LASPI}: Detection and diagnostics of gearbox faults},
-  publisher = {Universit{\'e} Bourgogne Franche-Comt{\'e}},
+  author    = {Soualhi, Moncef and Soualhi, Abdenour and Nguyen, Thi-Phuong Khanh and Medjaher, Kamal and Clerc, Guy and Razik, Hubert},
+  publisher = {Laboratoire d'Analyse des Signaux et des Processus Industriels},
   year      = {2023},
   doi       = {10.25666/DATAUBFC-2023-03-06}
 }

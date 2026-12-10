@@ -86,6 +86,8 @@ The GitHub repository holds the generator notebook that turns segments into feat
   title   = {The {OPS-SAT} benchmark for detecting anomalies in satellite telemetry},
   author  = {Ruszczak, Bogdan and Kotowski, Krzysztof and Evans, David and Nalepa, Jakub},
   journal = {Scientific Data},
+  volume  = {12},
+  pages   = {710},
   year    = {2025},
   doi     = {10.1038/s41597-025-05035-3}
 }

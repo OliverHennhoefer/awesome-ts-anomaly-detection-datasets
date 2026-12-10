@@ -16,7 +16,7 @@ labels: "isFraud and isFlaggedFraud per transaction"
 anomaly_rate: "About 0.13 % fraudulent"
 license: "Simulator: GPL-3.0 (GitHub); Kaggle data: CC BY-SA 4.0"
 released: "2016 (EMSS); Kaggle data set PaySim1"
-source: https://github.com/BBQtime/Synthetic-Financial-Datasets-For-Fraud-Detection
+source: https://github.com/EdgarLopezPhD/PaySim
 ---
 
 # PaySim
@@ -40,7 +40,7 @@ source: https://github.com/BBQtime/Synthetic-Financial-Datasets-For-Fraud-Detect
 | Anomaly rate | About 0.13 % fraudulent |
 | License | Simulator: GPL-3.0 (GitHub); Kaggle data: CC BY-SA 4.0 |
 | Released | 2016 (EMSS); Kaggle data set PaySim1 |
-| Links | [Source](https://github.com/BBQtime/Synthetic-Financial-Datasets-For-Fraud-Detection) |
+| Links | [Source](https://github.com/EdgarLopezPhD/PaySim) |
 
 </div>
 <!-- END:facts -->
@@ -68,7 +68,7 @@ Fraudster agents take over customer accounts, transfer the balance to another ac
 
 ## Format and access
 
-The Kaggle data set is one CSV file. The simulator source is on GitHub and can generate new logs with different parameters.
+The [Kaggle data set (PaySim1)](https://www.kaggle.com/datasets/ealaxi/paysim1) is one CSV file. The simulator source is on GitHub and can generate new logs with different parameters.
 
 ## Known issues
 

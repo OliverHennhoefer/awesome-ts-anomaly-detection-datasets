@@ -64,11 +64,11 @@ flowchart LR
 
 ## Origin and collection
 
-EDEN ISS is a research greenhouse built by the German Aerospace Center (DLR) and partners to study food production for long-duration space missions. It was deployed in 2018 near the German Neumayer III polar station in Antarctica and operates as an almost closed loop: air, water and nutrients are recirculated. The 2020 dataset covers the third mission year and was published by DLR's Institute of Data Science (Rewicki, Norman, Vrakking).
+EDEN ISS is a research greenhouse built by the German Aerospace Center (DLR) and partners to study food production for long-duration space missions. It was deployed in 2018 near the German Neumayer III polar station in Antarctica and operates as an almost closed loop: air, water and nutrients are recirculated. The 2020 dataset covers the third mission year and was published by Rewicki and Vrakking (DLR Institute of Data Science) with Norman (Technion).
 
 ## Anomalies and labels
 
-The release itself contains no ground-truth labels. Rewicki et al. (ECML PKDD 2024 workshop) apply discord-based detectors (MDI, DAMP) and cluster the detected anomalies into types in univariate and multivariate settings, which documents what kinds of anomalies occur. Use the data for unsupervised detection and characterisation, or derive labels with documented criteria.
+The release itself contains no ground-truth labels. Rewicki et al. (ECML PKDD 2024) apply discord-based detectors (MDI, DAMP) and cluster the detected anomalies into types in univariate and multivariate settings, which documents what kinds of anomalies occur. Use the data for unsupervised detection and characterisation, or derive labels with documented criteria.
 
 ## Format and access
 
@@ -86,6 +86,9 @@ The release itself contains no ground-truth labels. Rewicki et al. (ECML PKDD 20
   title     = {Unraveling Anomalies in Time: Unsupervised Discovery and Isolation of Anomalous Behavior in Bio-regenerative Life Support System Telemetry},
   author    = {Rewicki, Ferdinand and Gawlikowski, Jakob and Niebling, Julia and Denzler, Joachim},
   booktitle = {Machine Learning and Knowledge Discovery in Databases. Applied Data Science Track (ECML PKDD 2024)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {14949},
+  pages     = {207--222},
   publisher = {Springer},
   year      = {2024},
   doi       = {10.1007/978-3-031-70378-2_13}

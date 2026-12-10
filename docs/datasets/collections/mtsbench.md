@@ -61,7 +61,7 @@ Labels and anomaly types are those of the source datasets. The summary file reco
 
 ## Format and access
 
-The repository provides a download script that fetches and converts the series into `Datasets/mTSBench/`, along with detector and selector code. Some sources (for example SWaT) are not redistributed.
+The prepared train/validation/test CSV files are hosted on Hugging Face (`PLAN-Lab/mTSBench`) and are cloned with Git LFS into `Datasets/`; the GitHub repository holds the detector and selector code and `Datasets/data_summary.csv`.
 
 ## Known issues
 

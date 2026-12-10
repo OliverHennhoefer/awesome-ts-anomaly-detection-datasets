@@ -1,18 +1,18 @@
 ---
 title: TimeSeriesBench / EasyTSAD
 short: TimeSeriesBench / EasyTSAD
-summary: An industrial-grade univariate TSAD benchmark and toolkit that evaluates detectors in per-series, all-in-one and zero-shot settings, released with an expert-annotated web-service dataset.
+summary: An industrial-grade univariate TSAD benchmark and toolkit that evaluates detectors in per-series, all-in-one and zero-shot settings, released with a new production network-equipment KPI dataset (NEK).
 domain: Benchmark collection (univariate, AIOps)
 modality: Univariate
 provenance: Mixed
 access: Open
 caveat: false
 year: 2024
-size: "Public univariate collections (e.g. AIOps KPI, NAB, Yahoo, UCR, TODS) plus the WSD industrial dataset"
+size: "Public univariate collections (AIOps KPI, WSD, Yahoo, NAB, UCR, TODS-generated synthetic data) plus the new NEK industrial dataset"
 channels: "1"
 sampling: "Source-dependent"
-anomaly_types: "Operational KPI anomalies (WSD) and inherited types"
-labels: "Expert annotations (WSD); source labels otherwise"
+anomaly_types: "Operational KPI anomalies (NEK, WSD) and inherited types"
+labels: "Source labels; NEK collected from a production environment"
 anomaly_rate: "Source-dependent"
 license: "See repository"
 released: "2024 (arXiv); EasyTSAD on PyPI"
@@ -25,7 +25,7 @@ paper: https://arxiv.org/abs/2402.10802
 <!-- BEGIN:facts -->
 <div class="ds-tags"><span class="ds-tag">Univariate</span> <span class="ds-tag ds-tag--mixed">Mixed anomalies</span> <span class="ds-tag ds-tag--access-open">Open access</span></div>
 
-<p class="ds-lede">An industrial-grade univariate TSAD benchmark and toolkit that evaluates detectors in per-series, all-in-one and zero-shot settings, released with an expert-annotated web-service dataset.</p>
+<p class="ds-lede">An industrial-grade univariate TSAD benchmark and toolkit that evaluates detectors in per-series, all-in-one and zero-shot settings, released with a new production network-equipment KPI dataset (NEK).</p>
 
 <div class="ds-facts" markdown>
 
@@ -33,11 +33,11 @@ paper: https://arxiv.org/abs/2402.10802
 | --- | --- |
 | Domain | Benchmark collection (univariate, AIOps) |
 | Modality | Univariate |
-| Size | Public univariate collections (e.g. AIOps KPI, NAB, Yahoo, UCR, TODS) plus the WSD industrial dataset |
+| Size | Public univariate collections (AIOps KPI, WSD, Yahoo, NAB, UCR, TODS-generated synthetic data) plus the new NEK industrial dataset |
 | Channels | 1 |
 | Sampling | Source-dependent |
-| Anomaly types | Operational KPI anomalies (WSD) and inherited types |
-| Labels | Expert annotations (WSD); source labels otherwise |
+| Anomaly types | Operational KPI anomalies (NEK, WSD) and inherited types |
+| Labels | Source labels; NEK collected from a production environment |
 | Anomaly rate | Source-dependent |
 | License | See repository |
 | Released | 2024 (arXiv); EasyTSAD on PyPI |
@@ -63,7 +63,7 @@ TimeSeriesBench was developed by Haotian Si, Changhua Pei and colleagues (Comput
 
 ## Anomalies and labels
 
-Besides public collections, the benchmark releases an industrial web-service KPI dataset annotated by experts (often referred to as **WSD**; it also appears in TSB-AD).
+Besides public collections, including the web-service KPI dataset **WSD** from Zhang et al. (2022), which also appears in TSB-AD, the benchmark releases a new production dataset, **NEK** (Network Equipment KPI).
 
 ## Format and access
 
@@ -78,7 +78,7 @@ Besides public collections, the benchmark releases an industrial web-service KPI
 ```bibtex
 @misc{si2024timeseriesbench,
   title         = {{TimeSeriesBench}: An Industrial-Grade Benchmark for Time Series Anomaly Detection Models},
-  author        = {Si, Haotian and Pei, Changhua and Cui, Hang and Yang, Jingwen and Sun, Yongqian and Zhang, Shenglin and Li, Jingjing and Zhang, Haiming and Han, Jing and Pei, Dan and Li, Jianhui and Xie, Gaogang},
+  author        = {Si, Haotian and Li, Jianhui and Pei, Changhua and Cui, Hang and Yang, Jingwen and Sun, Yongqian and Zhang, Shenglin and Li, Jingjing and Zhang, Haiming and Han, Jing and Pei, Dan and Xie, Gaogang},
   year          = {2024},
   eprint        = {2402.10802},
   archivePrefix = {arXiv}

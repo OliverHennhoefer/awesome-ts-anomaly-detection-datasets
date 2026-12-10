@@ -87,6 +87,8 @@ ZIP archives per experiment on Zenodo with CSV time series, YAML metadata and an
   title   = {Batch Distillation Data for Developing Machine Learning Anomaly Detection Methods},
   author  = {Arweiler, Justus and Jungjohann, Indra and Muraleedharan, Aparna and Leitte, Heike and Burger, Jakob and M{\"u}nnemann, Kerstin and Jirasek, Fabian and Hasse, Hans},
   journal = {Scientific Data},
+  volume  = {13},
+  pages   = {513},
   year    = {2026},
   doi     = {10.1038/s41597-026-07124-3}
 }

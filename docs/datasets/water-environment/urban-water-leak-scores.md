@@ -84,6 +84,8 @@ One CSV (`input_model_potenc_predXfault7_A.csv`) and a README on Zenodo.
   title   = {A multisource dataset for anomaly detection and fault prediction in urban water distribution networks},
   author  = {B{\'a}bela, J{\'a}n and Munk, Michal and Munkov{\'a}, Da{\v{s}}a},
   journal = {Scientific Data},
+  volume  = {13},
+  pages   = {901},
   year    = {2026},
   doi     = {10.1038/s41597-026-07203-5}
 }

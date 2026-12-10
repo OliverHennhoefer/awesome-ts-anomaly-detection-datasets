@@ -13,7 +13,7 @@ channels: "Accelerometers at various positions and directions (X, Y, Z); each se
 sampling: "1024 Hz"
 anomaly_types: "Abnormal sensor behaviour in flight-test measurements"
 labels: "Training sequences considered normal; validation labels not provided in the public record"
-anomaly_rate: "Unknown a priori in the validation set"
+anomaly_rate: "Not given in the public record; Garcia et al. (2020) report 297 normal and 297 anomalous of the 594 validation sequences"
 license: "CC BY-NC-SA 4.0"
 released: "2020 (ETH Research Collection); data collected 2018"
 source: https://doi.org/10.3929/ethz-b-000415151
@@ -38,7 +38,7 @@ paper: https://arxiv.org/abs/2005.07031
 | Sampling | 1024 Hz |
 | Anomaly types | Abnormal sensor behaviour in flight-test measurements |
 | Labels | Training sequences considered normal; validation labels not provided in the public record |
-| Anomaly rate | Unknown a priori in the validation set |
+| Anomaly rate | Not given in the public record; Garcia et al. (2020) report 297 normal and 297 anomalous of the 594 validation sequences |
 | License | CC BY-NC-SA 4.0 |
 | Released | 2020 (ETH Research Collection); data collected 2018 |
 | Links | [Source](https://doi.org/10.3929/ethz-b-000415151) · [Paper](https://arxiv.org/abs/2005.07031) |

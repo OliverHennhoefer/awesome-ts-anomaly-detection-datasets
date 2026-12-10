@@ -82,6 +82,9 @@ Clone the repository and follow the README to download the prepared data. The le
   author  = {Qiu, Xiangfei and Li, Zhe and Qiu, Wanghui and Hu, Shiyan and Zhou, Lekui and Wu, Xingjian and Li, Zhengyu and Guo, Chenjuan and Zhou, Aoying and Sheng, Zhenli and Hu, Jilin and Jensen, Christian S. and Yang, Bin},
   journal = {Proceedings of the VLDB Endowment},
   volume  = {18},
-  year    = {2025}
+  number  = {9},
+  pages   = {2775--2789},
+  year    = {2025},
+  doi     = {10.14778/3746405.3746407}
 }
 ```

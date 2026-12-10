@@ -74,7 +74,7 @@ Obtain the data from the Hugging Face page above after accepting the Yahoo terms
 - **Trivial anomalies.** Wu and Keogh show that a large share of S5 series can be solved by one-line rules such as thresholding the first difference, so S5 accuracy says little about a detector's ability to model temporal structure.
 - **Label problems.** Audits report missing and questionable labels in A1.
 - **Run-to-failure bias.** In many series the anomaly sits near the end, which rewards detectors that simply score late points higher.
-- Barrish and van Vuuren recommend dropping A2 to A4 for headline results and keeping A1 only after filtering problematic series.
+- Barrish and van Vuuren recommend retaining A1 only after filtering problematic series.
 
 See [Benchmark quality](../../guide/benchmark-quality.md) for the general background.
 

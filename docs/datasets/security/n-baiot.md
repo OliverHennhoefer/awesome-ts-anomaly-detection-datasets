@@ -17,7 +17,7 @@ anomaly_rate: "Attack traffic dominates the instance count"
 license: "CC BY 4.0 (UCI)"
 released: "2018"
 source: https://archive.ics.uci.edu/dataset/442/detection+of+iot+botnet+attacks+n+baiot
-paper: https://ieeexplore.ieee.org/document/8399342
+paper: https://doi.org/10.1109/MPRV.2018.03367731
 ---
 
 # N-BaIoT
@@ -41,7 +41,7 @@ paper: https://ieeexplore.ieee.org/document/8399342
 | Anomaly rate | Attack traffic dominates the instance count |
 | License | CC BY 4.0 (UCI) |
 | Released | 2018 |
-| Links | [Source](https://archive.ics.uci.edu/dataset/442/detection+of+iot+botnet+attacks+n+baiot) · [Paper](https://ieeexplore.ieee.org/document/8399342) |
+| Links | [Source](https://archive.ics.uci.edu/dataset/442/detection+of+iot+botnet+attacks+n+baiot) · [Paper](https://doi.org/10.1109/MPRV.2018.03367731) |
 
 </div>
 <!-- END:facts -->

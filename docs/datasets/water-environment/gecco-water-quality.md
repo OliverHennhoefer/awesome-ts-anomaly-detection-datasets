@@ -17,7 +17,6 @@ anomaly_rate: "Low single-digit percent of minutes"
 license: "CC BY 4.0"
 released: "2018 and 2019 (GECCO conference challenges)"
 source: https://zenodo.org/records/3884398
-code: https://zenodo.org/records/4304080
 ---
 
 # GECCO Industrial Challenge: Drinking Water Quality
@@ -41,7 +40,7 @@ code: https://zenodo.org/records/4304080
 | Anomaly rate | Low single-digit percent of minutes |
 | License | CC BY 4.0 |
 | Released | 2018 and 2019 (GECCO conference challenges) |
-| Links | [Source](https://zenodo.org/records/3884398) · [Code](https://zenodo.org/records/4304080) |
+| Links | [Source](https://zenodo.org/records/3884398) |
 
 </div>
 <!-- END:facts -->
@@ -67,7 +66,7 @@ The `EVENT` column marks minutes that domain experts consider part of a water-qu
 Zenodo records with CSV files plus the call for participation, rules and a resource package with baseline code:
 
 - 2018: `1_gecco2018_water_quality.csv`
-- 2019: train, test and validation files, and a merged file
+- 2019 ([separate Zenodo record](https://zenodo.org/records/4304080)): train, test and validation files, and a merged file
 
 ## Known issues
 

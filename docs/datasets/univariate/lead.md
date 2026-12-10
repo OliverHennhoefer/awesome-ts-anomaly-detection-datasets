@@ -81,6 +81,7 @@ The repository contains `data/lead1.0-small.zip` with one CSV (`building_id`, `t
   title     = {{LEAD1.0}: A Large-scale Annotated Dataset for Energy Anomaly Detection in Commercial Buildings},
   author    = {Gulati, Manoj and Arjunan, Pandarasamy},
   booktitle = {Proceedings of the Thirteenth ACM International Conference on Future Energy Systems (e-Energy '22)},
+  pages     = {485--488},
   year      = {2022},
   doi       = {10.1145/3538637.3539761}
 }

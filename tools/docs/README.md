@@ -21,6 +21,12 @@ python tools/docs/figures.py nab smd
 
 Figures are committed, so building the site needs neither the data nor `figures.py`.
 
+## Styling
+
+All site styling is in `docs/stylesheets/extra.css`. The colours are defined once at the top of that file, as one block of tokens for light mode and one for dark mode; the rest of the file only refers to them.
+
+Figures are rendered on a white background. In dark mode the stylesheet inverts them, so a new figure needs no dark variant, provided it is drawn on white like the others.
+
 ## Adding a dataset page
 
 Copy a page from the same section of `docs/datasets/`, edit the front matter and the text sections, then run `sync_pages.py`. Front matter fields: `title`, `short`, `summary`, `domain`, `modality`, `provenance` (Real, Induced, Simulated, Synthetic, Mixed, Unlabeled, Unspecified), `access` (Open, Gated, Login, Request), `caveat`, `year`, `size`, `channels`, `sampling`, `anomaly_types`, `labels`, `anomaly_rate`, `license`, `released`, `source`, `paper`, `code`. Quote values that contain a colon.

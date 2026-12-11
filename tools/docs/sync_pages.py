@@ -276,7 +276,7 @@ def catalog_figures(pages: list[dict]) -> None:
         "Unspecified": "#dfe1e5",
     }
     secs = [s for s in SECTIONS]
-    f, ax = plt.subplots(figsize=(fs.WIDTH, 4.0))
+    f, ax = plt.subplots(figsize=(fs.CATALOG_WIDTH, 3.9))
     y = np.arange(len(secs))[::-1]
     left = np.zeros(len(secs))
     for p in prov_order:
@@ -291,13 +291,26 @@ def catalog_figures(pages: list[dict]) -> None:
     ax.tick_params(axis="y", length=0)
     ax.grid(axis="y", visible=False)
     ax.grid(axis="x")
+    ax.set_axisbelow(True)  # keep grid lines from reading as segment boundaries
     ax.set_xlabel("Datasets")
     ax.set_title(f"{len(pages)} datasets by section and anomaly provenance")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.4, -0.2), ncols=7, frameon=False, fontsize=8)
-    fs.save(f, "catalog", "sections")
+    ax.xaxis.set_major_locator(plt.MultipleLocator(2))
+    f.tight_layout()
+    f.legend(
+        *ax.get_legend_handles_labels(),
+        loc="upper center",
+        bbox_to_anchor=(0.5, 0.0),
+        ncols=7,
+        frameon=False,
+        fontsize=8,
+        handlelength=1.0,
+        handleheight=1.0,
+        columnspacing=1.4,
+    )
+    fs.save(f, "catalog", "sections", dpi=fs.CATALOG_DPI)
 
     # Access and caveat summary as two small bar groups.
-    f, axes = plt.subplots(1, 2, figsize=(fs.WIDTH, 2.0))
+    f, axes = plt.subplots(1, 2, figsize=(fs.CATALOG_WIDTH, 1.9))
     acc = Counter(m["access"] for m in pages)
     labels = [a for a in ACCESS if acc.get(a)]
     fs.hbar(axes[0], [access_label(a) for a in labels], [acc[a] for a in labels])
@@ -306,19 +319,21 @@ def catalog_figures(pages: list[dict]) -> None:
     fs.hbar(axes[1], list(cav), list(cav.values()))
     axes[1].set_title("Benchmark caveats", fontsize=9.5)
     f.tight_layout(w_pad=3)
-    fs.save(f, "catalog", "access")
+    fs.save(f, "catalog", "access", dpi=fs.CATALOG_DPI)
 
     # Release timeline.
     years = [int(str(m["year"])) for m in pages if m.get("year")]
     if years:
-        f, ax = plt.subplots(figsize=(fs.WIDTH, 2.2))
+        f, ax = plt.subplots(figsize=(fs.CATALOG_WIDTH, 2.3))
         c = Counter(years)
         xs = np.arange(min(years), max(years) + 1)
         ax.bar(xs, [c.get(x, 0) for x in xs], color=fs.ACCENT, width=0.7)
         ax.set_xticks([x for x in xs if x % 5 == 0])
         ax.set_ylabel("Datasets")
         ax.set_title("First public release year of the listed datasets")
-        fs.save(f, "catalog", "years")
+        ax.yaxis.set_major_locator(plt.MultipleLocator(2))
+        f.tight_layout()
+        fs.save(f, "catalog", "years", dpi=fs.CATALOG_DPI)
 
 
 def main(check: bool = False) -> int:

@@ -1,5 +1,7 @@
 ---
 title: Comparison table
+hide:
+  - toc
 ---
 
 # Comparison table

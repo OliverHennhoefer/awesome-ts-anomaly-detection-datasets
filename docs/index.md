@@ -39,39 +39,16 @@ A curated, documented catalog of public datasets and benchmark suites for time-s
 
 ## Where to start
 
-<div class="grid cards" markdown>
+<div class="ds-start" markdown>
 
--   **Benchmark quality**
-
-    ---
-
-    Four common defects of anomaly benchmarks and which datasets they affect.
-
-    [Benchmark quality](guide/benchmark-quality.md)
-
--   **Evaluation pitfalls**
-
-    ---
-
-    Why point adjustment inflates F1, and which metrics to report instead.
-
-    [Evaluation pitfalls](guide/evaluation.md)
-
--   **Choosing a dataset**
-
-    ---
-
-    A short decision guide by task, domain and label type.
-
-    [Choosing a dataset](guide/choosing.md)
-
--   **Comparison table**
-
-    ---
-
-    All datasets in one view: domain, modality, provenance, access and caveats.
-
-    [Comparison table](guide/comparison.md)
+- [Benchmark quality](guide/benchmark-quality.md)
+  Four common defects of anomaly benchmarks and which datasets they affect.
+- [Evaluation pitfalls](guide/evaluation.md)
+  Why point adjustment inflates F1, and which metrics to report instead.
+- [Choosing a dataset](guide/choosing.md)
+  A short decision guide by task, domain and label type.
+- [Comparison table](guide/comparison.md)
+  All datasets in one view: domain, modality, provenance, access and caveats.
 
 </div>
 

@@ -33,6 +33,12 @@ ACCENT_3 = "#00b894"  # third category, used sparingly
 WIDTH = 9.0  # inches; rendered at DPI below -> ~1300 px wide
 DPI = 150
 
+# The catalog overview charts have little detail and sit in the text column
+# of the site (about 690 px), so they are drawn narrower (larger type once
+# scaled to the column) and exported at a higher resolution.
+CATALOG_WIDTH = 7.2
+CATALOG_DPI = 200
+
 
 def setup() -> None:
     family = "Inter" if any("Inter" in f.name for f in font_manager.fontManager.ttflist) else "DejaVu Sans"
@@ -172,10 +178,10 @@ def figure(h: float = 2.6, w: float = WIDTH, **kw):
     return plt.subplots(figsize=(w, h), **kw)
 
 
-def save(fig, slug: str, name: str) -> Path:
+def save(fig, slug: str, name: str, *, dpi: int = DPI) -> Path:
     out = FIG_DIR / slug
     out.mkdir(parents=True, exist_ok=True)
     path = out / f"{name}.png"
-    fig.savefig(path, dpi=DPI, bbox_inches="tight", pad_inches=0.12)
+    fig.savefig(path, dpi=dpi, bbox_inches="tight", pad_inches=0.12)
     plt.close(fig)
     return path

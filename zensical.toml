@@ -7,7 +7,7 @@ site_name = "TSAD Datasets"
 site_description = "A field guide to public time-series anomaly detection datasets: origin, labels, known issues and data previews."
 site_url = "https://oliverhennhoefer.github.io/awesome-ts-anomaly-detection-datasets/"
 repo_url = "https://github.com/OliverHennhoefer/awesome-ts-anomaly-detection-datasets"
-repo_name = "awesome-ts-anomaly-detection-datasets"
+repo_name = "GitHub"
 edit_uri = "edit/main/docs/"
 copyright = "Content dedicated to the public domain under CC0 1.0. Dataset licenses are set by their respective owners."
 extra_css = ["stylesheets/extra.css"]
@@ -133,7 +133,6 @@ features = [
   "navigation.indexes",
   "navigation.instant",
   "navigation.path",
-  "navigation.sections",
   "navigation.tabs",
   "navigation.top",
   "navigation.tracking",
@@ -141,19 +140,21 @@ features = [
   "toc.follow",
 ]
 
+# Colours are set in docs/stylesheets/extra.css ("custom" turns the theme's
+# built-in palettes off).
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-primary = "white"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to dark mode"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
-primary = "black"
-accent = "indigo"
+primary = "custom"
+accent = "custom"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to light mode"
 

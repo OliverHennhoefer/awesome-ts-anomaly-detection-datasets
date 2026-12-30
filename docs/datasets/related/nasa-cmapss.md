@@ -16,7 +16,7 @@ labels: "Remaining useful life (RUL); health state and failure mode in N-CMAPSS"
 anomaly_rate: "Not applicable (every trajectory ends in failure)"
 license: "NASA open data (U.S. government work)"
 released: "C-MAPSS 2008; N-CMAPSS 2021"
-source: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
+source: https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/
 paper: https://doi.org/10.1109/PHM.2008.4711414
 ---
 
@@ -41,7 +41,7 @@ paper: https://doi.org/10.1109/PHM.2008.4711414
 | Anomaly rate | Not applicable (every trajectory ends in failure) |
 | License | NASA open data (U.S. government work) |
 | Released | C-MAPSS 2008; N-CMAPSS 2021 |
-| Links | [Source](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) · [Paper](https://doi.org/10.1109/PHM.2008.4711414) |
+| Links | [Source](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) · [Paper](https://doi.org/10.1109/PHM.2008.4711414) |
 
 </div>
 <!-- END:facts -->

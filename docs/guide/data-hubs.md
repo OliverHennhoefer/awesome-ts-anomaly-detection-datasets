@@ -12,7 +12,7 @@ Repositories and catalogs where more time-series anomaly data can be found. Data
 | [EDP Open Data](https://edp.com/en/innovation/data) | Open data from solar, wind and thermal energy assets |
 | [Hugging Face Datasets](https://huggingface.co/datasets?sort=trending&search=time+series+anomaly) | Community hub with a growing number of time-series and anomaly-detection mirrors |
 | [IEEE DataPort](https://ieee-dataport.org/) | Dataset platform linked to IEEE publications; some datasets need a subscription |
-| [NASA PCoE Data Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) | Prognostics data: batteries, bearings, milling and the C-MAPSS turbofan simulations |
+| [NASA PCoE Data Repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) | Prognostics data: batteries, bearings, milling and the C-MAPSS turbofan simulations |
 | [Open Time Series](https://opentimeseries.com/datasets/public_datasets/) | Catalog of public time-series portals, benchmark collections and domain sources |
 | [PHM Society Data Repository](https://data.phmsociety.org/) | Data challenges and condition-monitoring datasets from the PHM Society |
 | [PhysioNet](https://physionet.org/about/database/) | Physiological and clinical time series with documentation and software |

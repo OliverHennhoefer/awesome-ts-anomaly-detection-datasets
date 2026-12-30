@@ -617,7 +617,7 @@ Seventy-eight half-hour ECG recordings supplementing supraventricular-arrhythmia
 - Domain: cardiac arrhythmia and physiological event detection.
 - **Benchmark caveat:** not created as a generic anomaly dataset; state the anomaly-label mapping and filter recordings with unreasonably high anomaly density ([Barrish and van Vuuren](https://openreview.net/forum?id=RyMLAr5tFU)).
 
-### [NASA C-MAPSS and N-CMAPSS](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/)
+### [NASA C-MAPSS and N-CMAPSS](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/)
 
 Simulated commercial turbofan engine run-to-failure trajectories for prognostics and fault diagnostics; N-CMAPSS incorporates real commercial flight conditions across 128 engine units and seven failure modes.
 
@@ -652,7 +652,7 @@ Modified subset of KDD Cup 1999 network connection records commonly used as an o
 - **[EDP Open Data](https://edp.com/en/innovation/data)** — Open datasets for solar photovoltaic, wind, and thermal-energy technology.
 - **[Hugging Face Datasets](https://huggingface.co/datasets?sort=trending&search=time+series+anomaly)** — Community dataset hub with a growing collection of time-series and anomaly-detection mirrors.
 - **[IEEE DataPort](https://ieee-dataport.org/)** — Dataset sharing platform connected to IEEE research publications.
-- **[NASA Prognostics Center of Excellence Data Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/)** — Prognostics and systems-health repository covering battery, bearing, milling, and C-MAPSS turbofan degradation time series.
+- **[NASA Prognostics Center of Excellence Data Repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/)** — Prognostics and systems-health repository covering battery, bearing, milling, and C-MAPSS turbofan degradation time series.
 - **[Open Time Series](https://opentimeseries.com/datasets/public_datasets/)** — Catalog of public time-series dataset portals, benchmark collections, and domain-specific sources.
 - **[PHM Society Data Repository](https://data.phmsociety.org/)** — Prognostics and Health Management Society repository for data challenges and condition-monitoring datasets.
 - **[PhysioNet Open Access Databases](https://physionet.org/about/database/)** — Large collection of physiological and clinical research time series with software and documentation.

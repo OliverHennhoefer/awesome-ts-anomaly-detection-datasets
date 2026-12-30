@@ -14,3 +14,10 @@
 
 # Documentation site; returns 404 until GitHub Pages is enabled and the first deploy runs.
 ^https://oliverhennhoefer\.github\.io/awesome-ts-anomaly-detection-datasets/?$
+
+# Redirects to earthdata.nasa.gov, which returns HTTP 403 to automated link checkers.
+^https://nsidc\.org/data/smap/data$
+
+# Legacy SUTD iTrust subdomain fails DNS resolution and replacement pages currently return 404.
+^https://itrust\.sutd\.edu\.sg/itrust-labs-home/itrust-labs_(swat|wadi)/$
+^https://itrust\.sutd\.edu\.sg/itrust-labs_datasets/$
